@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="AutoCAD.Compatibility.props" />
+  <ItemGroup Condition="'$(AutoCADRuntime)' == ''">
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+</Project>

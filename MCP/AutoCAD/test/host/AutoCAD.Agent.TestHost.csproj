@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\..\plugin\AutoCAD.Compatibility.props" />
+  <ItemGroup>
+    <ProjectReference Include="..\..\plugin\AutoCAD.Agent.csproj" />
+  </ItemGroup>
+</Project>
